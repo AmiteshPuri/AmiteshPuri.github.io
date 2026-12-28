@@ -63,7 +63,7 @@ export const publications = [
 export const reports = [
   {
     id: 'fm-ood',
-    group: 'Independent research reports',
+    group: 'Project report',
     title: 'Physics-residual Flow Matching under distribution shift',
     subtitle: 'A study on next-step generative modelling',
     venue: 'Independent research report',
@@ -80,7 +80,7 @@ export const reports = [
   /*
   {
     id: 'fm-paths',
-    group: 'Independent research reports',
+    group: 'Project report',
     title: 'When does a geodesic probability path help latent flow matching?',
     subtitle: 'A controlled study on a latent PDE surrogate',
     venue: 'Independent research report',
