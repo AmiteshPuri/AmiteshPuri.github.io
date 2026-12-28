@@ -165,7 +165,7 @@ export const credentials = [
 
 export const skills = [
   { group: 'Programming', items: ['Python', 'R'] },
-  { group: 'ML / DL', items: ['PyTorch', 'TensorFlow', 'Keras', 'Hugging Face Transformers', 'scikit-learn', 'PyCaret'] },
+  { group: 'ML / DL', items: ['PyTorch', 'TensorFlow', 'Keras', 'Hugging Face Transformers', 'scikit-learn', 'PyCaret', 'PINNeAPPle'] },
   { group: 'Scientific & data', items: ['NumPy', 'Pandas', 'Matplotlib', 'Seaborn', 'pseudospectral solvers'] },
   { group: 'Tools', items: ['Git', 'Gradio', 'Streamlit', 'Hugging Face Hub', 'Argilla'] },
 ]
