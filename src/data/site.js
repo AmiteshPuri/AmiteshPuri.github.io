@@ -46,17 +46,8 @@ export const nav = [
 ]
 
 // Peer-reviewed publications, newest first. `self` is shown in bold in the author list.
-export const publications = [
-  {
-    title: 'Message Passing Graph Neural Networks: A Study',
-    authors: ['Simran', 'A. Puri', 'S. Akansha'],
-    self: 'A. Puri',
-    venue: 'Global and Stochastic Analysis',
-    details: '12(1), 80–89',
-    year: '2025',
-    url: 'https://doi.org/10.64837/gsa.12.1.7',
-  },
-]
+// The heading is hidden while the list is empty.
+export const publications = []
 
 // The reports — the centrepiece. Blurbs are short, self-contained descriptions
 // (the full detail lives in each PDF). Reports are listed under their `group` heading.
