@@ -10,14 +10,13 @@ export const profile = {
   email: 'amiteshpuri007@gmail.com',
   github: 'https://github.com/AmiteshPuri',
   githubUser: 'AmiteshPuri',
-  scholar: 'https://scholar.google.com/citations?user=-C3E7g8AAAAJ',
   linkedin: 'https://www.linkedin.com/in/amitesh-puri-7b6b991aa/',
   cv: 'cv/Amitesh_Puri_CV.pdf',
   photo: 'images/profile.jpg',
   // Short paragraphs: the research direction, the background behind it, then why dynamical systems and how the reports are done.
   bio: [
     'I am interested in machine learning for physical systems, where mathematics, dynamical systems and generative modelling meet. A numerical solver can be applied to a new system once its governing equations are written down, whereas a learned model usually has to be trained again. I want to understand how learned representations can capture the structure of physical dynamics, so that a model stays reliable when parameters, regimes or the equations themselves change, and adapts to a new system with little or no fine-tuning.',
-    'I completed my M.Sc. in Applied Mathematics and Computing at Manipal Academy of Higher Education, and have done coursework from IISc Bangalore on the mathematical foundations of machine learning and on generative AI from first principles. My master’s project on distribution shift in graph learning and my later experiments with generative models of fluid flow raised the same question. How well does a learned model capture the structure of a system, and how much does that hold up under OOD settings?',
+    'I completed my M.Sc. in Applied Mathematics and Computing at Manipal Academy of Higher Education in 2025. Since then I have completed an NPTEL course on the mathematical foundations of machine learning and IISc’s online CCE-PROFICIENCE course on generative AI, and I am now reproducing a published paper so that I can work on its limitations. My master’s project on distribution shift in graph learning and my later experiments with generative models of fluid flow raised the same question. How well does a learned model capture the structure of a system, and how much does that hold up under OOD settings?',
     'What draws me to dynamical systems is that a learned model’s errors rarely stay small. They build up over a rollout, so a model that is accurate one step ahead can drift far from the true trajectory, especially once conditions move away from the training data.',
   ],
 }
@@ -105,21 +104,14 @@ export const education = [
     degree: 'M.Sc. Applied Mathematics & Computing',
     place: 'Manipal Academy of Higher Education (MIT Manipal)',
     when: 'Aug 2023 – Jun 2025',
-    detail: 'CGPA 7.28 / 10',
+    detail: null,
     cert: 'certificates/MSc_Degree_Certificate.pdf',
   },
   {
     degree: 'B.Sc. Mathematics',
     place: 'Ramnagar College, Vidyasagar University',
     when: 'Jul 2017 – Oct 2020',
-    detail: 'Final grade 6.21 / 10',
-    cert: null,
-  },
-  {
-    degree: 'Higher Secondary (Class XII)',
-    place: 'Kishorenagar Sachindra Siksha Sadan',
-    when: '2014 – 2016',
-    detail: '76.4%',
+    detail: null,
     cert: null,
   },
 ]
@@ -140,7 +132,7 @@ export const thesis = {
 export const credentials = [
   {
     name: 'Generative AI – Principles and Applications',
-    org: 'IISc Bangalore',
+    org: 'Centre for Continuing Education, IISc · CCE-PROFICIENCE (online)',
     when: 'May – Jul 2026',
     detail: 'Grade A+',
     pdf: 'certificates/IISc_Generative_AI_Principles_and_Applications.pdf',
@@ -149,7 +141,7 @@ export const credentials = [
     name: 'Mathematical Foundations of Machine Learning',
     org: 'NPTEL · IISc Bangalore',
     when: 'Jan – Apr 2026',
-    detail: 'Consolidated score 68%',
+    detail: 'Elite certificate · 12-week course',
     pdf: 'certificates/NPTEL_Math_Foundations_ML.pdf',
   },
 ]
@@ -165,7 +157,6 @@ export const socials = (p = profile) =>
   [
     { label: 'Email', href: `mailto:${p.email}`, value: p.email, icon: 'mail' },
     { label: 'GitHub', href: p.github, value: `github.com/${p.githubUser}`, icon: 'github' },
-    p.scholar && { label: 'Google Scholar', href: p.scholar, value: 'scholar.google.com', icon: 'scholar' },
-    { label: 'LinkedIn', href: p.linkedin, value: 'linkedin.com/in/amitesh-puri', icon: 'linkedin' },
+    { label: 'LinkedIn', href: p.linkedin, value: 'linkedin.com/in/amitesh-puri-7b6b991aa', icon: 'linkedin' },
     { label: 'Curriculum vitae', href: p.cv, value: 'Amitesh_Puri_CV.pdf', icon: 'cv' },
-  ].filter(Boolean)
+  ]

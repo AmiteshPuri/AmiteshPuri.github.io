@@ -1,4 +1,4 @@
-import { interests, profile } from '../data/site.js'
+import { interests, profile, socials } from '../data/site.js'
 import { asset } from '../util.jsx'
 
 export default function About() {
@@ -12,6 +12,14 @@ export default function About() {
           </h1>
 
           <p className="mt-2 text-[0.95rem] text-ink-muted">{profile.location}</p>
+
+          <p className="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-[0.92rem]">
+            {socials(profile).map((s) => (
+              <a key={s.label} href={asset(s.href)} className="text-accent hover:text-accent-deep">
+                {s.icon === 'cv' ? 'CV' : s.label}
+              </a>
+            ))}
+          </p>
 
           <div className="mt-6 space-y-4 text-[0.98rem] leading-relaxed text-ink-soft">
             {profile.bio.map((para, i) => (

@@ -12,7 +12,7 @@ export default function ReportCard({ report, index = 0, onOpen }) {
         <button
           type="button"
           onClick={() => onOpen(report)}
-          className="hidden justify-self-start overflow-hidden rounded border border-line bg-surface shadow-sm transition-shadow duration-300 hover:border-accent group-hover:shadow-md sm:block"
+          className="hidden self-start justify-self-start overflow-hidden rounded border border-line bg-surface shadow-sm transition-shadow duration-300 hover:border-accent group-hover:shadow-md sm:block"
           aria-label={`Read ${report.title}`}
         >
           <img

@@ -52,7 +52,7 @@ so keep those paths stable when replacing files. The CV's LaTeX source is in `cv
 To regenerate a report preview after replacing a PDF (needs `pdftoppm` from poppler / MiKTeX):
 
 ```bash
-pdftoppm -png -f 1 -l 1 -scale-to-x 500 public/reports/fm-paths.pdf public/reports/fm-paths-preview
+pdftoppm -png -f 1 -l 1 -scale-to-x 500 -scale-to-y -1 public/reports/fm-paths.pdf public/reports/fm-paths-preview
 # then rename the produced *-01.png to fm-paths-preview.png
 ```
 
